@@ -1,6 +1,6 @@
 # Semesterarbeit Moderne Softwareentwicklung WS 25/26
-## Projektthema
-### CityFeedback
+## Projektthema und Anforderungen
+### Thema: CityFeedback
 Bürgerbeteiligungs- und Beschwerdesystem: Eine Plattform, auf der Bürger Anliegen oder Beschwerden an die Stadtverwaltung richten und deren Bearbeitungsfortschritt verfolgen können. 
 
 ### Funktionale Anforderungen:
